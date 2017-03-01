@@ -1,5 +1,3 @@
-//story, gameplay, assets (images and sound), storyboard
-
 Story
 -----
 The story of our game is that a lost mouse has been separated from its mice family. It finds itself in a sewer. The mouse must go through obstacles in the sewer to reach to its family in the attic of the house above. First, it runs around in the sewer and go through a pipe system to get inside of the house. Second, it finds itself in a bathroom and travels to the living room, looking for a way to get to the second floor of the house. Once a path is found, the mouse travels through the ventilation system similar to the pipe system. After that, the lost mouse must find one more way in order to reach the attic. Once the last path is found, the lost mouse finds itself climbing through the cable system of the house. After the mouse passes through all these levels, it reunites with its family!
@@ -8,8 +6,18 @@ Throughout the game, the mouse faces various obstacles in its search for the way
 
 Gameplay
 -----
+* Platformer/puzzle game
+* Seems like runner-type of game as well
 
 Assets
+-----
+* Art
+* Sound
+
+Data Structures
+-----
+
+Technical Mechanisms
 -----
 
 Storyboard
