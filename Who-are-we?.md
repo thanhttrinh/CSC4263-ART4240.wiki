@@ -1,24 +1,18 @@
-**Who are we?**
-Kooinami Games is a group of students from Louisiana State University, working together to create content for our Video Game Design class (CSC4263/ART4240) taught by Dr. Robert Kooima (https://github.com/rlk). 
+**Who are we?**  
+Kooinami Games is a group of students from Louisiana State University, working together to create content for our Video Game Design class (CSC4263/ART4240) taught by Dr. Robert Kooima (https://github.com/rlk).  
 
+**Christina Tran** - Artist/Team Captain  
+https://github.com/c-tran12  
 
-**Christina Tran** - Artist/Team Captain
-https://github.com/c-tran12
+**Thanh Trinh** - Team Leader  
+https://github.com/thanhttrinh  
 
+**Tuyet-Ngoc Le** - Level Designer  
+https://github.com/tle83  
 
-**Thanh Trinh** - Team Leader
-https://github.com/thanhttrinh
+**Timothy Ratliff** - Sound Designer/Programmer  
+https://github.com/TimothyRatliff  
+Timothy is pursuing a computer science (software engineering) major and music minor. He is responsible for all sound aspects of our game, and will be doing some of the programming.  
 
-
-**Tuyet-Ngoc Le** - Level Designer
-https://github.com/tle83
-
-
-**Timothy Ratliff** - Sound Designer/Programmer
-https://github.com/TimothyRatliff
-Timothy is pursuing a computer science (software engineering) major and music minor. He is responsible for all sound aspects of our game, and will be doing some of the programming.
-
-
-**Josh Wempe** - Programmer
-https://github.com/jwemp1
-
+**Josh Wempe** - Programmer  
+https://github.com/jwemp1  
