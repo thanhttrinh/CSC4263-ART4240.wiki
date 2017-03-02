@@ -15,4 +15,5 @@ Table of Content
 3. [Level Design](https://github.com/thanhttrinh/CSC4263-ART4240/wiki/Level-Design)
 4. [Player Mechanics](https://github.com/thanhttrinh/CSC4263-ART4240/wiki/Player-Mechanics)
 5. [Scripts](https://github.com/thanhttrinh/CSC4263-ART4240/wiki/Scripts)
-6. [Enemies](https://github.com/thanhttrinh/CSC4263-ART4240/wiki/Enemies)
+6. [Assets](https://github.com/thanhttrinh/CSC4263-ART4240/wiki/Assets)
+7. [Enemies](https://github.com/thanhttrinh/CSC4263-ART4240/wiki/Enemies)
