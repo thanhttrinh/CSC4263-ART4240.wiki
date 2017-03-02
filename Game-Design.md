@@ -9,16 +9,4 @@ Gameplay
 * Platformer/puzzle game
 * Seems like runner-type of game as well
 
-Assets
------
-* Art
-* Sound
 
-Data Structures
------
-
-Technical Mechanisms
------
-
-Storyboard
------
