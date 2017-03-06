@@ -15,4 +15,4 @@ Table of Content
 4. [Player Mechanics](https://github.com/thanhttrinh/CSC4263-ART4240/wiki/Player-Mechanics)
 5. [Scripts](https://github.com/thanhttrinh/CSC4263-ART4240/wiki/Scripts)
 6. [Assets](https://github.com/thanhttrinh/CSC4263-ART4240/wiki/Assets)
-7. [Enemies](https://github.com/thanhttrinh/CSC4263-ART4240/wiki/Enemies)
+7. [Obstacles](https://github.com/thanhttrinh/CSC4263-ART4240/wiki/Obstacles)
