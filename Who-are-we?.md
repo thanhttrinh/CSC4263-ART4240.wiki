@@ -6,6 +6,7 @@ https://github.com/c-tran12
 
 **Thanh Trinh** - Team Leader  
 https://github.com/thanhttrinh  
+Thanh is a Computer Science major concentrating in Software Engineering, double minoring in Information Technology Management and Digital Media Technology. 
 
 **Tuyet-Ngoc Le** - Level Designer  
 https://github.com/tle83  
