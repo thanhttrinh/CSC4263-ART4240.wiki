@@ -7,7 +7,7 @@ Our company name is Kooinami Games. The name of our game is _Washed Away_.
 ***
 
 
-Table of Content
+Table of Contents
 -----
 1. [Story](https://github.com/thanhttrinh/CSC4263-ART4240/wiki/Game-Design)<br />
 2. [Storyboard](https://github.com/thanhttrinh/CSC4263-ART4240/wiki/Storyboard)
