@@ -3,7 +3,6 @@ Kooinami Games is a group of students from Louisiana State University, working t
 
 **Christina Tran** - Artist/Team Captain  
 https://www.behance.net/ctran12
-
 Christina is a current Graphic Design Junior who in charge of the game's art, including character design, scene animations, and all other miscellaneous assets seen by the player.
 
 **Thanh Trinh** - Team Leader  
