@@ -1,5 +1,3 @@
-**Level Design**<br />
-------
 **Game Levels**<br />
 ---
 1. Sewage<br />
