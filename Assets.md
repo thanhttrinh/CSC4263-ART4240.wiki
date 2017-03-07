@@ -8,7 +8,7 @@ Several assets that will be used in the game's first sewer level will include gr
 
 Each stage will be mapped out in it's entirety rather than by scene-to-scene so that the camera will be programmed to follow the Mouse as he traverses in his world seamlessly.
 
-Cut scenes, or transitions to each level, will be that of a storybook. The art will change into that reminiscent of a crayon drawing and light pastel colors to emulate that of an imaginative thought or retelling of a story (which eventually the user finds out that at the end of the game that it is just that--a retelling of his journey back home to his family). 
+Cut scenes, or transitions to each level, will be that of a storybook. The art will change into that reminiscent of a crayon drawing and use rotoscoping* to emulate that of an imaginative thought or retelling of a story (which eventually the user finds out that at the end of the game that it is just that--a retelling of his journey back home to his family). 
 
 The beginning of the game will start a bit abruptly with the mouse falling into the sewer (as signified by sound alone as the screen fades into the first level), but the storybook transitions will appear when the mouse goes to the next stage and/or after the opening credits*.
 
