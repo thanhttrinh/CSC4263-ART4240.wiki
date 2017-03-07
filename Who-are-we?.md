@@ -2,7 +2,7 @@
 Kooinami Games is a group of students from Louisiana State University, working together to create content for our Video Game Design class (CSC4263/ART4240) taught by Dr. Robert Kooima (https://github.com/rlk).  
 
 **Christina Tran** - Artist/Team Captain  
-https://www.behance.net/ctran12 
+https://www.behance.net/ctran12  
 Christina is a current Graphic Design Junior who in charge of the game's art, including character design, scene animations, and all other miscellaneous assets seen by the player.
 
 **Thanh Trinh** - Team Leader  
