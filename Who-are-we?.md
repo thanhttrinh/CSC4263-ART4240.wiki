@@ -1,4 +1,3 @@
-**Who are we?**  
 Kooinami Games is a group of students from Louisiana State University, working together to create content for our Video Game Design class (CSC4263/ART4240) taught by Dr. Robert Kooima (https://github.com/rlk).  
 
 **Christina Tran** - Artist/Team Captain  
