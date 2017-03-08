@@ -9,7 +9,8 @@ https://github.com/thanhttrinh
 Thanh is a Computer Science major concentrating in Software Engineering, double minoring in Information Technology Management and Digital Media Technology. 
 
 **Tuyet-Ngoc Le** - Level Designer  
-https://github.com/tle83  
+https://github.com/tle83   
+Tuyet is a Computer Science major concentrating in Software Engineering with a double minor in Digital Media Technology and Robotics Engineering.
 
 **Timothy Ratliff** - Sound Designer/Programmer  
 https://github.com/TimothyRatliff  
