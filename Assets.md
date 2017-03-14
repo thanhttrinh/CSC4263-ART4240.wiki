@@ -14,6 +14,22 @@ The beginning of the game will start a bit abruptly with the mouse falling into 
 
 _* = Under consideration_
 
+**Mouse**   
+![Left Mouse](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/mouse_leftopen.png) ![Left Mouse Closed](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/mouse_leftclosed.png) ![Right Mouse](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/mouse_rightopen.png) ![Right Mouse Closed](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/mouse_rightclosed.png)
+
+
+**Fly**   
+![Fly Down](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/fly-down.png) ![Fly Up](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/fly-up.png)
+
+
+**Pipes**   
+![Left Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/largepipe_left-clean.png)![Right Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/largepipe_right-dirty.png)
+
+![Large Left Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/largepipe_left-dirty.png) ![Large Right Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/largepipe_right-clean.png)
+
+![Small Left Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/smallpipe_left-clean.png)![Small Right Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/smallpipe_right-dirty.png)
+
+![Small Left Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/smallpipe_left-dirty.png) ![Small Right Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/smallpipe_right-clean.png)
 
 Sound
 -----  
