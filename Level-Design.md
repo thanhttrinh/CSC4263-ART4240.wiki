@@ -1,6 +1,6 @@
 **Game Levels**
 ---
-1. Sewage
+1. Sewer
 
 2. Living room 
 
@@ -20,7 +20,7 @@ Washed Away will have two types of camera actions, both within 2D space. This is
 ---
 In the beginning, the first goal of the game is to intuitively teach the player the game mechanics. Although the game is story based, having to stop and read instruction texts would stop the flow of the game.
 
-1. Player wake up in a dark sewage.
+1. Player wake up in a dark sewer.
    * Introduce path indicator
    * Introduce player movement keys
 
