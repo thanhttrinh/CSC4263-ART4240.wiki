@@ -30,4 +30,9 @@ In the beginning, the first goal of the game is to intuitively teach the player 
 3. As the player enter the second stage of the first level
    * Player will be introduced to the item that will reveal dark area within a maze puzzle
 
+**Level Concepts**
+---
+1. Sewer Level, phase 1
+![Sewer Concept](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/Level%20Concepts/SewerLevelConcept.png)
+
 
