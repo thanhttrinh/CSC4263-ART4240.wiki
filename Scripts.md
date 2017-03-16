@@ -1,7 +1,6 @@
 | Script | Description |
 | --- | --- |
-| MenuChange | Changes from menu screen to first level of game when middle box is clicked |
-| PlayerMovement | Moves the main character using WASD keys |
-| RebindableKeys | Allows for the rebinding of keys that control the main character |
+| MenuChange | "Hub" of the game. Main logo, start button, exit button |
+| PlayerMovement | Moves the main character using WASD keys, dash is also located here |
 | CameraFollow | Camera follows the main character |
-|  |  |
+| ButtonClick | Script that detects the click of start button |
