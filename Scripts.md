@@ -1,6 +1,10 @@
 | Script | Description |
 | --- | --- |
 | ButtonClick | Script that detects the click of start button |
-| PlayerMovement | Moves the main character using WASD keys, dash is also located here |
 | CameraFollow | Camera follows the main character |
+| Dash | |
+| ExitButton | |
 | FlyFollow | Ensures that the fly stays attached to the mouse |
+| Health | Keep track of the player's health |
+| PlayButton | Animate the *Play* Button in the Main Menu |
+| PlayerMovement | Moves the main character using WASD keys |
