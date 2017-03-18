@@ -2,6 +2,7 @@
 | --- | --- |
 | ButtonClick | Script that detects the click of start button |
 | CameraFollow | Camera follows the main character |
+| ChangeLane | |
 | Dash | |
 | ExitButton | |
 | FlyFollow | Ensures that the fly stays attached to the mouse |
