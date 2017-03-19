@@ -7,6 +7,6 @@
 | ExitButton | |
 | FlyFollow | Ensures that the fly stays attached to the mouse |
 | Health | Keep track of the player's health |
-| PlayButton | Animate the *Play* Button in the Main Menu |
-| PlayerAnimation | Changes animations depending on player's state of movement |
+| PlayButton | Animate the Play* Button in the Main Menu |
+| PlayerAnimation | Change animations depending on player's state of movement |
 | PlayerMovement | Moves the main character using WASD keys |
