@@ -1,6 +1,5 @@
 | Script | Description |
 | --- | --- |
-| ButtonClick | Script that detects the click of start button |
 | CameraFollow | Camera follows the main character |
 | ChangeLane | |
 | Dash | |
@@ -10,3 +9,4 @@
 | PlayButton | Animate the Play* Button in the Main Menu |
 | PlayerAnimation | Change animations depending on player's state of movement |
 | PlayerMovement | Moves the main character using WASD keys |
+| SceneTransition | Script that detects scene transitions |
