@@ -7,6 +7,7 @@ Throughout the game, the mouse faces various obstacles in his search for the way
 Gameplay
 -----
 * Platformer/puzzle game
-* Seems like runner-type of game as well
+* Runner/Get away elements
+* Has a small focus on story
 
 
