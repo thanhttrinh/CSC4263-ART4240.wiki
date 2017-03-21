@@ -10,4 +10,4 @@
 | PlayerAnimation | Change animations depending on player's state of movement |
 | PlayerMovement | Moves the main character using WASD keys |
 | MovementRestriction | Disable a movement from the player after entering a trigger |
-| SceneTransition | Script that detects scene transitions |
+| SceneTransition | Script that controls scene transitions |
