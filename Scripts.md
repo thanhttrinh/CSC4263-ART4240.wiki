@@ -8,6 +8,6 @@
 | LaneLoop | Moves the mouse from the end of a lane to the beginning |
 | PlayButton | Animate the Play* Button in the Main Menu |
 | PlayerAnimation | Change animations depending on player's state of movement |
-| PlayerMovement | Moves the main character using WASD keys |
+| PlayerController | Moves the player using WASD keys |
 | MovementRestriction | Disable a movement from the player after entering a trigger |
 | SceneTransition | Script that controls scene transitions |
