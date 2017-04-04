@@ -7,7 +7,7 @@
 
 **Scene**
 ---
-Washed Away will have two types of camera actions, both within 2D space. This is to give ... 
+Washed Away will have one camera action within 2D space.
 
 1. Top-Down angle
    * In this angle, the camera will stay fixed on the area around the player however, it will move accordingly (usually up) once the player move pass the Y position's edges of the game view.
