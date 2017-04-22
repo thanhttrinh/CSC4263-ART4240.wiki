@@ -27,7 +27,10 @@ In the beginning, the first goal of the game is to intuitively teach the player 
 
 **Level Concepts**
 ---
-1. Sewer Level, phase 1
+1. Sewer Level
 ![Sewer Concept](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/Level%20Concepts/SewerLevelConcept.png)
+
+2. Sewer Level version 2
+![Sewer Concept 2](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/Level%20Concepts/SewerLevelConcept2.png)
 
 
