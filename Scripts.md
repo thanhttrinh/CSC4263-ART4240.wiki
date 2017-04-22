@@ -2,11 +2,12 @@
 | --- | --- |
 | CameraFollow | Camera follows the main character |
 | CatSwipe | Timed the cat's damage attack |
+| DashPopUp | Display an image that teach the user how to use the Dash mechanic |
 | ExitButton | Ends the game from the menu screen |
 | FallingWaterDelete | Destroy the falling water and foam game objects |
 | FlyFollow | Ensures that the fly stays attached to the mouse |
 | Health | Keep track of the player's health |
-| JumpPopUp | Display an image teach the user how to use the Jump mechanic|
+| JumpPopUp | Display an image that teach the user how to use the Jump mechanic|
 | LaneLoop | Moves the mouse from the end of a lane to the beginning |
 | MovementRestriction | Disable a movement from the player after entering a trigger |
 | PlayButton | Animate the Play* Button in the Main Menu |
