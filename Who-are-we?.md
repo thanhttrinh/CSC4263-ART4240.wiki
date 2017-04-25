@@ -17,4 +17,5 @@ https://github.com/TimothyRatliff
 Timothy is pursuing a computer science (software engineering) major and music minor. He is responsible for all sound aspects of our game, and will be doing some of the programming.  
 
 **Josh Wempe** - Programmer  
+Josh is a Computer Science major with a concentration in Software Engineering.
 https://github.com/jwemp1  
