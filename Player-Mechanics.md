@@ -12,5 +12,5 @@ Under discussion: However, there are chances for the player to gain back missing
 
 * Jump
 
-This allows the player to jump from one side to another. In order to jump, the player must press the 'Space' key. This allows the player to dodge certain obstacles.
+This allows the player to jump from one side to another. In order to jump, the player must press the 'Space' key. This allows the player to dodge certain obstacles. Jump increases the movement speed of the player.
 
