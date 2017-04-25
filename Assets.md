@@ -29,4 +29,6 @@ _* = Under consideration_
 
 Sound
 -----  
-All music and sound effects for Washed Away will be created by hand and uploaded to the Kooinami Games soundcloud, available here: https://soundcloud.com/kooinami-games
+All music and sound effects for Washed Away will uploaded to the Kooinami Games soundcloud, available here: https://soundcloud.com/kooinami-games
+
+Credit for the orchestral soundtrack we used goes to the LSU Symphonic Winds Ensemble for performance of Maslanka's Symphony 8. https://www.facebook.com/LSUBands/
