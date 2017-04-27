@@ -14,10 +14,9 @@ Several assets that will be used in the game include pipe barricades, jumping pl
 
 ![Instance Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_instance.png) 
 
-![Soda Platform](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_right4.png) 
+![Soda Platform](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/coke1.png) ![Soda Platform](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/coke2.png) 
 
-![Cat Left](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/cat_left.png)
-![Cat Right](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/cat_right.png)
+![Cat](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/CAT_left.png) ![Cat](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/CAT_right.png)
 
 Sound
 -----  
