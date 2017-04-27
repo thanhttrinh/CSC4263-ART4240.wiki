@@ -8,6 +8,7 @@ Several assets that will be used in the game include pipe barricades, jumping pl
 
 ![Pipe 1](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_left1.png) 
 ![Pipe 2](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_left4.png) 
+
 ![Pipe 3](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_right1.png)
 ![Pipe 4](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_right4.png) 
 
