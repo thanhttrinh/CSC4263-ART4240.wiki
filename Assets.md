@@ -6,17 +6,12 @@ The overall art for the game will be in a pixel/low-poly stylization. _Washed Aw
 
 Several assets that will be used in the game include pipe barricades, jumping platforms, and even a swiping cat paw.
 
-![Left Pipe] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_left4.png)
-![Left Pipe] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_left1.png)
-![Right Pipe] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_right4.png)
-![Right Pipe] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_right1.png)
-
-![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/coke1.png)
+![Left Pipe] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_left4.png) ![Left Pipe] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_left1.png) ![Right Pipe] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_right4.png) ![Right Pipe] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_right1.png) 
+![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/coke1.png) 
 
 ![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_instance.png)
 
-![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/CAT_left.png)
-![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/CAT_right.png)
+![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/CAT_left.png) ![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/CAT_right.png)
 
 Sound
 -----  
