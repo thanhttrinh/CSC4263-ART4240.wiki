@@ -4,16 +4,19 @@ The overall art for the game will be in a pixel/low-poly stylization. _Washed Aw
 
 ![Mouse](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/mouse1.png) ![Fly](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/fly2.png) 
 
-Several assets that will be used in the game's first sewer level will include grungy barricades and pipes as well as running water graphics.
+Several assets that will be used in the game include pipe barricades, jumping platforms, and even a swiping cat paw.
 
-![Left Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/largepipe_left-clean.png)![Right Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/largepipe_right-dirty.png)
+![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_left4.png)
+![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_left1.png)
+![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_right4.png)
+![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_right1.png)
 
-![Large Left Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/largepipe_left-dirty.png) ![Large Right Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/largepipe_right-clean.png)
+![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/coke1.png)
 
-![Small Left Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/smallpipe_left-clean.png)![Small Right Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/smallpipe_right-dirty.png)
+![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_instance.png)
 
-![Small Left Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/smallpipe_left-dirty.png) ![Small Right Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/smallpipe_right-clean.png)
-
+![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/CAT_left.png)
+![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/CAT_right.png)
 
 Sound
 -----  
