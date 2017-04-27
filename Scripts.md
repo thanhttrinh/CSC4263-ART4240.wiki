@@ -6,7 +6,7 @@
 | ExitButton | Ends the game from the menu screen |
 | FallingWaterDelete | Destroy the falling water and foam game objects |
 | FlyFollow | Ensures that the fly stays attached to the mouse |
-| Health | Keep track of the player's health |
+| Health | Keep track of the player's health/play audio for taking damage |
 | JumpPopUp | Display an image that teach the user how to use the Jump mechanic|
 | LaneLoop | Moves the mouse from the end of a lane to the beginning |
 | MovementRestriction | Disable a movement from the player after entering a trigger |
@@ -17,4 +17,4 @@
 | SceneTransition | Script that controls scene transitions |
 | Warning | Toggle the warning image before incoming damage events |
 | WaterDisable | Toggle the middle water lane in the first level |
-| WaterFallTrigger | Timed the falling water that inflicts damage |
+| WaterFallTrigger | Timed the falling water that inflicts damage/play audio warning cue |
