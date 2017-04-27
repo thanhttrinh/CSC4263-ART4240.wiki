@@ -6,8 +6,10 @@ The overall art for the game will be in a pixel/low-poly stylization. _Washed Aw
 
 Several assets that will be used in the game include pipe barricades, jumping platforms, and even a swiping cat paw.
 
-![Pipe 1](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_left1.png) ![Pipe 2](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_left4.png) ![Pipe 3]
-(https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_right1.png) ![Pipe 4](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_right4.png) 
+![Pipe 1](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_left1.png) 
+![Pipe 2](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_left4.png) 
+![Pipe 3](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_right1.png)
+![Pipe 4](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_right4.png) 
 
 ![] (https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/coke1.png) 
 
