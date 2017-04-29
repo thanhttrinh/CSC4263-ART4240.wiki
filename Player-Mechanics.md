@@ -6,9 +6,7 @@ Player may only move right or left by using the A/D/arrow keys. However, the pla
 
 * Health Bar/Lives
 
-The player has a health bar or lives throughout the game. The player's health doesn't regenerate as (s)he progresses to the next level. As the player gets hit from either running water or the cat, the player loses certain amount of health with each hit.
-
-Under discussion: However, there are chances for the player to gain back missing health throughout the game. The player is allowed to obtain "health power ups" which are scattered throughout the game. However, the player can't get exceed maximum health. For example, the player originally has 100 health; the player cannot have health greater than 100.
+The player has a health bar or lives throughout the game. The player's health will regenerate as he progresses to the next level. As the player gets hit from either running water or the cat, the player loses certain amount of health with each hit.
 
 * Jump
 
