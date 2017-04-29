@@ -33,4 +33,4 @@ In the beginning, the first goal of the game is to intuitively teach the player 
 2. Sewer Level version 2
 ![Sewer Concept 2](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/Level%20Concepts/SewerLevelConcept2.png)
 
-
+This style of layout is consistent in both levels. The most noticeable changes are the movements from damaging obstacles.
