@@ -6,6 +6,8 @@ The overall art for the game will be in a pixel/low-poly stylization. _Washed Aw
 
 Several assets that will be used in the game include pipe barricades, sewer decorations/accessories, and even a swiping cat paw.
 
+Sewer Art Assets
+
 ![Pipe 1](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_left1.png) 
 ![Pipe 2](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_left4.png) 
 
@@ -14,7 +16,16 @@ Several assets that will be used in the game include pipe barricades, sewer deco
 
 ![Instance Pipe](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/pipe_instance.png) 
 
-![Soda Platform](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/coke1.png) ![Soda Platform](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/coke2.png) 
+![Soda Platform](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/coke1.png) ![Soda Platform](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/coke2.png)
+
+![Water Fall](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/waterfall1.png)
+![Water Mist](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/foam1.png)
+
+Yard Art Assets
+
+![Left Bush 1](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/bush1_left.png) ![Left Bush 2](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/bush2_left.png) ![Left Bush 3](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/bush3_left.png)
+
+![Right Bush 1](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/bush1_right.png) ![Right Bush 2](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/bush2_right.png) ![Right Bush 3](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/bush3_right.png)
 
 ![Cat](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/CAT_left.png) ![Cat](https://github.com/thanhttrinh/CSC4263-ART4240/blob/master/images/CAT_right.png)
 
